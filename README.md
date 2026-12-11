@@ -8,8 +8,7 @@ Systems & AI Runtime Engineer. I debug streaming gateways, MCP servers and agent
 | Repository | Merged PR / Commit | Root Cause Fixed |
 |---|---|---|
 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | [#57524](https://github.com/BerriAI/litellm/pull/57524) | The Responses→Chat streaming bridge dropped the assistant role from the finish-only chunk, so a text-free completion surfaced as HTTP 400 |
-| [modootoday/arks](https://github.com/modootoday/arks) | [#884](https://github.com/modootoday/arks/pull/884) | The MCP `--read-only` filter compared declared tool names instead of resolved ones, so 7 write tools stayed advertised |
-| [luqman-v1/9router-go](https://github.com/luqman-v1/9router-go) | [d40a815](https://github.com/luqman-v1/9router-go/commit/d40a815) | Chat-lane reasoning aliases were stripped before the upstream call, so `reasoning_content` never reached the provider |
+| [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | [#2395](https://github.com/tashfeenahmed/freellmapi/pull/2395) | fix(openai-compat): retry without replayed reasoning_content on a 400 that rejects it (#2394) |
 <!-- MERGED:END -->
 
 ## Two ways in
