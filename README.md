@@ -2,6 +2,11 @@
 
 Systems & AI Runtime Engineer. I debug streaming gateways, MCP servers and agent loops — then get the fix merged upstream.
 
+
+> **Stuck stack? → [qianyuan.ltd](https://qianyuan.ltd)**
+> 20-minute line-level root-cause diagnosis (RaaS): exact file + line number + minimal diff.
+> **$9.9 first trial · $29 standard fix · 100% automatic full refund if unresolved.**
+
 ## Verified Upstream Fixes (Merged)
 
 <!-- MERGED:START -->
