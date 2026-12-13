@@ -1,11 +1,14 @@
-# Alvin Xiao
+# Stuck in a 5-turn LLM retry loop? Stop burning tokens—get the exact diff.
+
+**Cheaper than 15 minutes of a senior engineer ($150/hr).** Line-level root cause & minimal patch in 20 mins, or **100% automatic refund**.
+
+Free 10-second triage, no signup → **[qianyuan.ltd/?src=github](https://qianyuan.ltd/?src=github)**
+
+**Verified upstream merges:** [BerriAI/litellm #57524](https://github.com/BerriAI/litellm/pull/57524) · [luqman-v1/9router-go #2170](https://github.com/luqman-v1/9router-go/pull/2170) · [modootoday/arks #884](https://github.com/modootoday/arks/pull/884)
+
+---
 
 Systems & AI Runtime Engineer. I debug streaming gateways, MCP servers and agent loops — then get the fix merged upstream.
-
-
-> **Stuck stack? → [qianyuan.ltd](https://qianyuan.ltd)**
-> 20-minute line-level root-cause diagnosis (RaaS): exact file + line number + minimal diff.
-> **$9.9 first trial · $29 standard fix · 100% automatic full refund if unresolved.**
 
 ## Verified Upstream Fixes (Merged)
 
