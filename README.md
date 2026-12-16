@@ -19,6 +19,7 @@ Systems & AI Runtime Engineer. I debug streaming gateways, MCP servers and agent
 |---|---|---|
 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | [#57524](https://github.com/BerriAI/litellm/pull/57524) | The Responses→Chat streaming bridge dropped the assistant role from the finish-only chunk, so a text-free completion surfaced as HTTP 400 |
 | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | [#2395](https://github.com/tashfeenahmed/freellmapi/pull/2395) | fix(openai-compat): retry without replayed reasoning_content on a 400 that rejects it (#2394) |
+| [jundot/omlx](https://github.com/jundot/omlx) | [#6479](https://github.com/jundot/omlx/pull/6479) | fix(tool_calling): keep quoted tool-call tags as text and recover drifted Qwen4 calls |
 <!-- MERGED:END -->
 
 ## Two ways in
