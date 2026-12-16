@@ -2,6 +2,8 @@
 
 **Cheaper than 15 minutes of a senior engineer ($150/hr).** Line-level root cause & minimal patch in 20 mins, or **100% automatic refund**.
 
+ESP32 / AI hardware pre-prototype review: [free pre-flash checklist](https://qianyuan.ltd/esp32-review-checklist) · [error_review_report](https://qianyuan.ltd/error-review)
+
 Free 10-second triage, no signup → **[qianyuan.ltd/?src=github](https://qianyuan.ltd/?src=github)**
 
 **Verified upstream merges:** [BerriAI/litellm #57524](https://github.com/BerriAI/litellm/pull/57524) · [luqman-v1/9router-go #2170](https://github.com/luqman-v1/9router-go/pull/2170) · [modootoday/arks #884](https://github.com/modootoday/arks/pull/884)
